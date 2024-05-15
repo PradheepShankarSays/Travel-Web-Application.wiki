@@ -1,6 +1,6 @@
 **WIKI - TEAM INNOVATORS**
 
-* [HOME](https://github.com/visnunathan8/The-Innovators---Concordia-Travel-Web-Application/wiki/01-Home)
+* [HOME](https://github.com/PradheepShankarSays/Travel-Web-Application/wiki)
 
 * [TEAM LAUNCH](https://github.com/visnunathan8/The-Innovators---Concordia-Travel-Web-Application/wiki/02-Team-Launch)
 
