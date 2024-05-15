@@ -2,23 +2,23 @@
 
 * [HOME](https://github.com/PradheepShankarSays/Travel-Web-Application/wiki)
 
-* [TEAM LAUNCH](https://github.com/visnunathan8/The-Innovators---Concordia-Travel-Web-Application/wiki/02-Team-Launch)
+* [TEAM LAUNCH](https://github.com/PradheepShankarSays/Travel-Web-Application/wiki/Team-Launch)
 
 **SPRINT 1**
 
-* [PLANNING](https://github.com/visnunathan8/The-Innovators---Concordia-Travel-Web-Application/wiki/Planning-Meeting-Report-SPRINT-1)
+* [PLANNING](https://github.com/PradheepShankarSays/Travel-Web-Application/wiki/PLANNING-1)
 
-* [DESIGN](https://github.com/visnunathan8/The-Innovators---Concordia-Travel-Web-Application/wiki/DESIGN) 
+* [DESIGN](https://github.com/PradheepShankarSays/Travel-Web-Application/wiki/DESIGN-1) 
 
-* [SCRUM 1](https://github.com/visnunathan8/The-Innovators---Concordia-Travel-Web-Application/wiki/SPRINT-1---Scrum-Meeting-1)
+* [SCRUM 1](https://github.com/PradheepShankarSays/Travel-Web-Application/wiki/SPRINT-1-%E2%80%90-Scrum-Meeting-1)
 
-* [SCRUM 2](https://github.com/visnunathan8/The-Innovators---Concordia-Travel-Web-Application/wiki/SPRINT-1-Scrum-Meeting-2)
+* [SCRUM 2](https://github.com/PradheepShankarSays/Travel-Web-Application/wiki/SPRINT-1-%E2%80%90-Scrum-Meeting-2)
 
-* [SCRUM 3](https://github.com/visnunathan8/The-Innovators---Concordia-Travel-Web-Application/wiki/SPRINT-1-Scrum-Meeting-3)
+* [SCRUM 3](https://github.com/PradheepShankarSays/Travel-Web-Application/wiki/SPRINT-1-%E2%80%90-Scrum-Meeting-3)
 
-* [SPRINT REVIEW](https://github.com/visnunathan8/The-Innovators---Concordia-Travel-Web-Application/wiki/SPRINT-REVIEW)
+* [SPRINT REVIEW](https://github.com/PradheepShankarSays/Travel-Web-Application/wiki/SPRINT-REVIEW-1)
 
-* [SPRINT RETROSPECTIVE](https://github.com/visnunathan8/The-Innovators---Concordia-Travel-Web-Application/wiki/Sprint-Retrospective) 
+* [SPRINT RETROSPECTIVE](https://github.com/PradheepShankarSays/Travel-Web-Application/wiki/Sprint-Retrospective-1) 
 
 **SPRINT 2**
 
